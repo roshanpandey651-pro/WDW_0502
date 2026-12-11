@@ -9,11 +9,11 @@
 
 <body>
     <table border="3" align="center" height="250" width="50%"> <td>
-        <form><fieldset>
-
+        <form>
             <h1 align="center">HOTEL ROOM BOOKING FORMAT</h1>
             <center>
-                <legend align="center"><b>Personal information</b></legend><br><hr>
+          <h1 align="center"><legend>Personal Information</legend></h1>
+          
                 <label for="fullname"> Full Name:<input type="text"></label><br><br>
                 <label for="email">Email:</label>
                 <input type="email" id="email" name="email" required><br><br> 
@@ -24,10 +24,10 @@
                 <select>
                     <option>Single Room</option>
                     <option>Double Room</option>
-                    <option>Triple Room</option>
+                    <option>Suite</option>
                     <option>Special Room</option>
                 </select><br><br>
-                Number of Guests:<input type="text" min="1" max="10" required><br><br>
+                Number of Guests:<input type="number" min="1" max="10" required><br><br>
                 Special Requests:<br>
                 <textarea rows="5" cols="50"></textarea><br><br>
                 <button type="Book Now">Book Now</button>
